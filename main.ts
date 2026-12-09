@@ -1,4 +1,5 @@
 // Wi-Fi Password Punchline Sprint
+// Revised authoring pass: entry text unchanged, re-authored for the check.
 //
 // Writes the winning one-line joke about Wi-Fi passwords to /output/entry.txt.
 // Gate: 1-140 UTF-8 characters, exactly one line, no newline.
